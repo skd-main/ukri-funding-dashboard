@@ -10,8 +10,8 @@ Source: Gateway to Research (GtR) - https://gtr.ukri.org
 
 ## Data Source
 Gateway to Research (GtR) - https://gtr.ukri.org
-Downloaded: June 2026
-174,405 projects, 25 columns
+- Downloaded: June 2026
+- 174,405 projects, 25 columns
 
 ## Project Structure
     .
